@@ -1,0 +1,3 @@
+Processing is program that is used to create a GUI for the user to control the Zumo robot with.
+
+The ControlP5 library is used to create buttons for a user to press that control what the Zumo robot does. This happens by translating the button clicks to letters that tell the Arduino what to do. This communicates with the Arduino through XBees that use serial. As long as the usb port that the XBee is connected to is defined in Processing and the serial baud rate is the same as the XBees then any commands given through the GUI travels to the XBee that is connected to the Arduino. This then controls the Zumo and Ultrasonic sensor.
