@@ -1,0 +1,3 @@
+There are 2 XBees needed in this project. One is plugged into a computer and the other is connected to the Arduino. 
+
+A program called XCTU allows both XBees to be configured to work with each other. Once this is set up commands given through the XCTU console on a computer with one XBee connected will transmit wirelessly to the other XBee. When this is plugged into the Arduino commands can be given through the XBees to control the Zumo robot and Ultrasonic sensor.  
