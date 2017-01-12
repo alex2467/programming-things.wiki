@@ -1,0 +1,3 @@
+The Ultrasonic sensor is what is used to detect if something is directly in front of the Zumo. The NewPing library is used in this project to get information from the sensor. 
+
+A function call sonar is used to define the sensor. It takes the trigger pin, echo pin and the max distance you want the sensor to scan to. The trigger and echo pins are the pins that the sensor is connected to on the Arduino. To get the sensor to scan all thats needed it to call the function ping_cm on the sensor variable. This will return the distance away in cm of any object that is in front of the Zumo. If there is no object found it will return 0.
